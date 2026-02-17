@@ -4,6 +4,7 @@ import { useEvents } from '../context/EventContext';
 import { CreditCard, User, Mail, Phone, Hash, ShieldAlert, Check } from 'lucide-react';
 import '../index.css';
 import { useSiteConfig } from '../context/SiteConfigContext';
+import { AnimatePresence, motion } from 'framer-motion';
 
 const Register = () => {
     const { id } = useParams();
@@ -296,7 +297,7 @@ const Register = () => {
                                         value={formData.name}
                                         onChange={handleChange}
                                         required
-                                        placeholder="John Doe"
+                                        placeholder="Harshu Tiwari"
                                         style={{ width: '100%', padding: '10px 10px 10px 40px', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', color: 'white', borderRadius: '4px' }}
                                     />
                                 </div>
@@ -312,7 +313,7 @@ const Register = () => {
                                         value={formData.email}
                                         onChange={handleChange}
                                         required
-                                        placeholder="john@example.com"
+                                        placeholder="dr5t@gmail.com"
                                         style={{ width: '100%', padding: '10px 10px 10px 40px', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', color: 'white', borderRadius: '4px' }}
                                     />
                                 </div>
