@@ -608,8 +608,8 @@ const Admin = () => {
                     className="btn"
                     style={{
                         background: activeTab === 'events' ? 'var(--accent-cyan)' : 'transparent',
-                        borderColor: 'var(--accent-cyan)',
-                        color: activeTab === 'events' ? 'black' : 'var(--accent-cyan)'
+                        borderColor: activeTab === 'events' ? 'var(--accent-cyan)' : 'var(--text-secondary)',
+                        color: activeTab === 'events' ? 'black' : 'var(--text-secondary)'
                     }}
                 >
                     Manage Events
@@ -618,9 +618,9 @@ const Admin = () => {
                     onClick={() => setActiveTab('gallery')}
                     className="btn"
                     style={{
-                        background: activeTab === 'gallery' ? 'var(--accent-magenta)' : 'transparent',
-                        borderColor: 'var(--accent-magenta)',
-                        color: activeTab === 'gallery' ? 'white' : 'var(--accent-magenta)'
+                        background: activeTab === 'gallery' ? 'var(--accent-cyan)' : 'transparent',
+                        borderColor: activeTab === 'gallery' ? 'var(--accent-cyan)' : 'var(--text-secondary)',
+                        color: activeTab === 'gallery' ? 'black' : 'var(--text-secondary)'
                     }}
                 >
                     Manage Gallery
@@ -629,9 +629,9 @@ const Admin = () => {
                     onClick={() => setActiveTab('settings')}
                     className="btn"
                     style={{
-                        background: activeTab === 'settings' ? 'var(--accent-gold)' : 'transparent',
-                        borderColor: 'var(--accent-gold)',
-                        color: activeTab === 'settings' ? 'black' : 'var(--accent-gold)'
+                        background: activeTab === 'settings' ? 'var(--accent-cyan)' : 'transparent',
+                        borderColor: activeTab === 'settings' ? 'var(--accent-cyan)' : 'var(--text-secondary)',
+                        color: activeTab === 'settings' ? 'black' : 'var(--text-secondary)'
                     }}
                 >
                     Site Settings
@@ -640,9 +640,9 @@ const Admin = () => {
                     onClick={() => setActiveTab('legacy')}
                     className="btn"
                     style={{
-                        background: activeTab === 'legacy' ? 'var(--accent-crimson)' : 'transparent',
-                        borderColor: 'var(--accent-crimson)',
-                        color: activeTab === 'legacy' ? 'white' : 'var(--accent-crimson)'
+                        background: activeTab === 'legacy' ? 'var(--accent-cyan)' : 'transparent',
+                        borderColor: activeTab === 'legacy' ? 'var(--accent-cyan)' : 'var(--text-secondary)',
+                        color: activeTab === 'legacy' ? 'black' : 'var(--text-secondary)'
                     }}
                 >
                     Manage Legacy
@@ -651,9 +651,9 @@ const Admin = () => {
                     onClick={() => setActiveTab('home')}
                     className="btn"
                     style={{
-                        background: activeTab === 'home' ? 'var(--accent-blue)' : 'transparent',
-                        borderColor: 'var(--accent-blue)',
-                        color: activeTab === 'home' ? 'white' : 'var(--accent-blue)'
+                        background: activeTab === 'home' ? 'var(--accent-cyan)' : 'transparent',
+                        borderColor: activeTab === 'home' ? 'var(--accent-cyan)' : 'var(--text-secondary)',
+                        color: activeTab === 'home' ? 'black' : 'var(--text-secondary)'
                     }}
                 >
                     Manage Home
@@ -662,9 +662,9 @@ const Admin = () => {
                     onClick={() => setActiveTab('socials')}
                     className="btn"
                     style={{
-                        background: activeTab === 'socials' ? 'var(--accent-orange)' : 'transparent',
-                        borderColor: 'var(--accent-orange)',
-                        color: activeTab === 'socials' ? 'black' : 'var(--accent-orange)'
+                        background: activeTab === 'socials' ? 'var(--accent-cyan)' : 'transparent',
+                        borderColor: activeTab === 'socials' ? 'var(--accent-cyan)' : 'var(--text-secondary)',
+                        color: activeTab === 'socials' ? 'black' : 'var(--text-secondary)'
                     }}
                 >
                     Manage Socials
@@ -673,9 +673,9 @@ const Admin = () => {
                     onClick={() => setActiveTab('studentCards')}
                     className="btn"
                     style={{
-                        background: activeTab === 'studentCards' ? 'var(--accent-emerald)' : 'transparent',
-                        borderColor: 'var(--accent-emerald)',
-                        color: activeTab === 'studentCards' ? 'black' : 'var(--accent-emerald)'
+                        background: activeTab === 'studentCards' ? 'var(--accent-cyan)' : 'transparent',
+                        borderColor: activeTab === 'studentCards' ? 'var(--accent-cyan)' : 'var(--text-secondary)',
+                        color: activeTab === 'studentCards' ? 'black' : 'var(--text-secondary)'
                     }}
                 >
                     Student Cards
@@ -684,9 +684,9 @@ const Admin = () => {
                     onClick={() => setActiveTab('analytics')}
                     className="btn"
                     style={{
-                        background: activeTab === 'analytics' ? 'var(--accent-indigo)' : 'transparent',
-                        borderColor: 'var(--accent-indigo)',
-                        color: activeTab === 'analytics' ? 'white' : 'var(--accent-indigo)'
+                        background: activeTab === 'analytics' ? 'var(--accent-cyan)' : 'transparent',
+                        borderColor: activeTab === 'analytics' ? 'var(--accent-cyan)' : 'var(--text-secondary)',
+                        color: activeTab === 'analytics' ? 'black' : 'var(--text-secondary)'
                     }}
                 >
                     Analytics
@@ -1259,9 +1259,9 @@ const Admin = () => {
                                     onClick={() => { setLegacyCategory(cat.key); setEditingLegacy(null); setLegacyForm({ name: '', role: '', image: '', description: '' }); }}
                                     className="btn"
                                     style={{
-                                        background: legacyCategory === cat.key ? 'var(--accent-crimson)' : 'transparent',
-                                        borderColor: 'var(--accent-crimson)',
-                                        color: legacyCategory === cat.key ? 'white' : 'var(--accent-crimson)',
+                                        background: legacyCategory === cat.key ? 'var(--accent-cyan)' : 'transparent',
+                                        borderColor: legacyCategory === cat.key ? 'var(--accent-cyan)' : 'var(--text-secondary)',
+                                        color: legacyCategory === cat.key ? 'black' : 'var(--text-secondary)',
                                         fontSize: '0.85rem',
                                         padding: '8px 16px'
                                     }}
